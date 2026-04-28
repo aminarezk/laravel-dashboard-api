@@ -6,7 +6,7 @@
         <div class="col">
             <form action={{route('users.saveupdate',$result->id)}} enctype="multipart/form-data" method="POST">
                 @csrf
-              
+                @method('PUT')
 
                 <input type="hidden"  name="old_id" value={{$result->id}}>
                 <input type="text" class="form-control mb-4" name="id" value="{{$result->id}}">
