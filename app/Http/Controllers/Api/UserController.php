@@ -4,6 +4,8 @@ namespace App\Http\Controllers\Api;
 
 use App\Category;
 use App\Http\Controllers\Controller;
+use App\Order;
+use App\Product;
 use App\User;
 use Illuminate\Http\Request;
 
@@ -16,15 +18,20 @@ class UserController extends Controller
                 'mesg' => 'unauthorized'
             ], 403);
         }
-        return User::all();
-        return Product::all();
-        return Category::all();
+        return response()->json([
+            'users' => User::all(),
+            'products' => Product::all(),
+            'categories' => Category::all(),
+        ]);
     }
 
     public function profile(Request $request)
     {
-        return response()->json($request->user());
-        return Product::select('id', 'name', 'price')->get();
-        return Order::where('user_id', $request->user()->id)->get();
+        return response()->json([
+
+            'users' => $request->user(),
+            'products' => Product::select('id', 'name', 'price')->get(),
+            'orders' => Order::where('user_id', $request->user()->id)->get(),
+        ]);
     }
 }
