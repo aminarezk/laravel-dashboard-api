@@ -33,6 +33,6 @@ Route::post('login', 'Api\AuthController@login');
 
 //token  اي راوت  جوه المجموعة دي مش هتتفتح إلا لو المستخدم “مسجّل دخول” ومعاه  
 Route::middleware('auth:sanctum')->group(function () {
-    Route::get('users', 'Api\UserController@index');
+    Route::get('index', 'Api\UserController@index');
     Route::get('profile', 'Api\UserController@profile');
 });
