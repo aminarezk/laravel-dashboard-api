@@ -37,6 +37,7 @@ return [
     "create new category" => "انشاء فئة جديدة",
     "create new order" => "انشاء طلب جديد",
     "User_id" => "رقم المستخدم",
+    "HexaShop" => "متجر",
 
 
 

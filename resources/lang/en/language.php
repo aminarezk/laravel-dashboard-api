@@ -37,6 +37,7 @@ return [
     "create new category" => "create new category",
     "create new order" => "create new order",
     "User_id" => "User_id",
+    "HexaShop" => "HexaShop",
 
 
 
