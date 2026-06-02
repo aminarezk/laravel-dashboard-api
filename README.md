@@ -75,23 +75,23 @@ Example API endpoints:
 
 ### Login Page
 
-![Login Page](screenshots/login.png)
+![Login Page](Screenshots\login.png)
 
 ### Admin Dashboard
 
-![Admin Dashboard](screenshots/dashboard.png)
+![Admin Dashboard](Screenshots/dashboard.png)
 
 ### CRUD Management Page
 
-![CRUD Page](screenshots/crud.png)
+![CRUD Page](Screenshots/crud.png)
 
 ### Create / Edit Form
 
-![Form Page](screenshots/form.png)
+![Form Page](Screenshots/form.png)
 
 ### API Testing (Postman)
 
-![Postman API](screenshots/postman.png)
+![Postman API](Screenshots/postman.png)
 
 ---
 
